@@ -1,4 +1,3 @@
-
 /* ========================================
    BASIC RESET
    ======================================== */
@@ -378,5 +377,24 @@ body.dark-mode .card-footer p {
     .contact-item {
         font-size: 0.78rem;
         padding: 11px 12px;
+    }
+}
+
+@media (max-width: 768px) {
+    nav {
+        flex-direction: column;
+    }
+
+    h1 {
+        font-size: 1.6rem;
+    }
+
+    .card,
+    #gallery-img {
+        max-width: 100%;
+    }
+
+    button {
+        min-height: 44px;
     }
 }
